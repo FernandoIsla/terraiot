@@ -1,0 +1,31 @@
+#pragma once
+
+#define DHT_PIN         4
+#define DHT_TYPE        DHT22
+
+#define LED_GREEN_PIN   18
+#define LED_BLUE_PIN    19
+#define LED_RED_PIN     21
+
+#define ENABLE_CLIMATE_ACTUATORS false
+
+#define RELAY_FAN_PIN     22
+#define RELAY_HEATER_PIN  23
+
+#define RELAY_ACTIVE_STATE   LOW
+#define RELAY_INACTIVE_STATE HIGH
+
+#define CLIMATE_HYSTERESIS_C 0.5f
+
+#define ENABLE_BLUETOOTH_BLE false
+#define BLE_DEVICE_NAME      "TerraAlert-ESP32"
+#define BLE_SERVICE_UUID     "4fafc201-1fb5-459e-8fcc-c5c9c331914b"
+#define BLE_TELEMETRY_UUID   "beb5483e-36e1-4688-b7f5-ea07361b26a8"
+#define BLE_COMMAND_UUID     "beb5483e-36e1-4688-b7f5-ea07361b26a9"
+
+#define SENSOR_READ_INTERVAL_MS     2500UL
+#define CLOUD_SYNC_INTERVAL_MS      3000UL
+#define HISTORY_PUSH_INTERVAL_MS    30000UL
+#define WIFI_RETRY_INTERVAL_MS      10000UL
+#define CRITICAL_BLINK_INTERVAL_MS  350UL
+#define TEST_SEQUENCE_STEP_MS       300UL
